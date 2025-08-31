@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Typing Speed Test</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <p class="top-badge">Typing Speed Test</p>
+    <h1 class="title">Test your typing skills</h1>
+
+    <div class="stats" aria-live="polite">
+      <div class="chip"><span class="label">Timing</span><span id="timing" class="value">30s</span></div>
+      <div class="chip"><span class="label">WPM</span><span id="wpm" class="value">0</span></div>
+      <div class="chip"><span class="label">Accuracy</span><span id="accuracy" class="value">100%</span></div>
+    </div>
+
+    <div id="prompt" class="prompt" aria-label="Text to type"></div>
+
+    <div class="type-area">
+      <textarea id="input" class="input" placeholder="Click Start, then begin typing here…" disabled></textarea>
+      <div class="hint">Tip: Use <strong>Tab</strong> to restart quickly. Backspace counts as correction, not extra words.</div>
+      <hr/>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="btn btn-start">Start</button>
+      <button id="resetBtn" class="btn btn-reset">Reset</button>
+    </div>
+
+    <div id="banner" class="banner"></div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
